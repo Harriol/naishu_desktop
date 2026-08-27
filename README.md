@@ -2,6 +2,10 @@
 
 一只会呼吸、会撒娇、会跟着鼠标跑的桌面宠物，用 Python 写的奶鼠（奶鼠），基于 AI 生成的多姿态图片实现逐帧动画。
 
+<p align="center">
+  <img src="assets/nai_shu.png" alt="奶鼠" width="260">
+</p>
+
 ## 功能特性
 
 - **逐帧动画**：idle（发呆）、wave（挥手）、jump（跳跃）、sleep（睡觉）、cheer（欢呼）、walk（走路）共 7 种姿态，切换自然
